@@ -43,4 +43,4 @@ Checks a GitOps repository for:
 ## Related
 
 - Article 24: "GitOps: It Is Not Git Plus Ops"
-- XERJ Corpus Hub: selected 2026-10-28 (runbook + diagnose commit f153c59)
+- XERJ Corpus Hub: corpus live on the hub, whole repository at a pinned commit, agreed 2026-10-29
